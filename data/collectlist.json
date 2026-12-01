@@ -2,10 +2,103 @@
   "user": "141769761",
   "type": "collect",
   "label": "看过",
-  "total_declared": 812,
-  "fetched": 810,
-  "fetched_at": "2026-11-30T07:17:34+0000",
+  "total_declared": 814,
+  "fetched": 812,
+  "fetched_at": "2026-12-01T15:21:55+0000",
   "movies": [
+    {
+      "id": "1302827",
+      "cid": "5002220067",
+      "title": "人工智能",
+      "aka": [
+        "A.I. Artificial Intelligence",
+        "AI人工智慧 [可播放]"
+      ],
+      "url": "https://movie.douban.com/subject/1302827/",
+      "cover": "data/posters/1302827.jpg",
+      "year": "2001",
+      "mark_date": "2026-11-30",
+      "rating": 3,
+      "comment": "1.看完更决定不买电车（虽然但是\n2.想要留住记忆不去遗忘",
+      "countries": [
+        "美国"
+      ],
+      "genres": [
+        "剧情",
+        "科幻"
+      ],
+      "languages": [
+        "英语"
+      ],
+      "runtime": "146分钟",
+      "intro_raw": "2001-06-29(美国) / 海利·乔·奥斯蒙 / 弗兰西丝·奥康纳 / 山姆·洛巴兹 / 杰克·托马斯 / 裘德·洛 / 威廉·赫特 / 梁振邦 / 克拉克·格雷格 / 凯文·苏斯曼 / 汤姆·加洛普 / 美国 / 史蒂文·斯皮尔伯格 / 146分钟 / 人工智能 / 剧情 / 科幻 / 布莱恩·奥尔迪斯 Brian Aldiss / 伊恩·沃森 Ian Watson / 史蒂文·斯皮尔伯格 Steven Spielberg / 英语",
+      "people": [
+        "海利·乔·奥斯蒙",
+        "弗兰西丝·奥康纳",
+        "山姆·洛巴兹",
+        "杰克·托马斯",
+        "裘德·洛",
+        "威廉·赫特",
+        "梁振邦",
+        "克拉克·格雷格",
+        "凯文·苏斯曼",
+        "汤姆·加洛普",
+        "史蒂文·斯皮尔伯格",
+        "人工智能",
+        "布莱恩·奥尔迪斯 Brian Aldiss",
+        "伊恩·沃森 Ian Watson",
+        "史蒂文·斯皮尔伯格 Steven Spielberg"
+      ],
+      "cover_remote": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p792257137.jpg"
+    },
+    {
+      "id": "4924694",
+      "cid": "5002094386",
+      "title": "自杀专卖店",
+      "aka": [
+        "Le magasin des suicides",
+        "嫌命长生店(港)",
+        "生命有限公司(台) [可播放]"
+      ],
+      "url": "https://movie.douban.com/subject/4924694/",
+      "cover": "data/posters/4924694.jpg",
+      "year": "2012",
+      "mark_date": "2026-11-30",
+      "rating": 3,
+      "comment": "概念可以！",
+      "countries": [
+        "法国",
+        "加拿大",
+        "比利时"
+      ],
+      "genres": [
+        "喜剧",
+        "动画",
+        "歌舞"
+      ],
+      "languages": [
+        "法语"
+      ],
+      "runtime": "79分钟",
+      "intro_raw": "2012-05-24(戛纳电影节) / 2012-09-26(法国) / 伯纳德·阿兰 / 伊莎贝尔·斯帕德 / 卡西·莫泰·克莱恩 / 伊莎贝拉·吉亚米 / 洛朗·简德隆 / 彼埃尔·弗兰斯科·马丁·拉弗尔 / 埃里克·梅泰耶 / 雅克·马修 / 于尔班·康塞利埃 / 帕斯卡尔·帕芒提耶 / 法国 / 加拿大 / 比利时 / 帕特里斯·勒孔特 / 79分钟 / 自杀专卖店 / 喜剧 / 动画 / 歌舞 / 帕特里斯·勒孔特 Patrice Leconte / Jean Teulé / 法语",
+      "people": [
+        "伯纳德·阿兰",
+        "伊莎贝尔·斯帕德",
+        "卡西·莫泰·克莱恩",
+        "伊莎贝拉·吉亚米",
+        "洛朗·简德隆",
+        "彼埃尔·弗兰斯科·马丁·拉弗尔",
+        "埃里克·梅泰耶",
+        "雅克·马修",
+        "于尔班·康塞利埃",
+        "帕斯卡尔·帕芒提耶",
+        "帕特里斯·勒孔特",
+        "自杀专卖店",
+        "帕特里斯·勒孔特 Patrice Leconte",
+        "Jean Teulé"
+      ],
+      "cover_remote": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p1558595836.jpg"
+    },
     {
       "id": "37154591",
       "cid": "5000560168",

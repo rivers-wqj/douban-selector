@@ -2,10 +2,54 @@
   "user": "141769761",
   "type": "wish",
   "label": "想看",
-  "total_declared": 431,
-  "fetched": 422,
-  "fetched_at": "2026-11-30T07:14:57+0000",
+  "total_declared": 432,
+  "fetched": 423,
+  "fetched_at": "2026-12-01T15:11:14+0000",
   "movies": [
+    {
+      "id": "36639612",
+      "cid": "5002224702",
+      "title": "秋日何时来",
+      "aka": [
+        "Quand vient l&#39;automne",
+        "When Fall Is Coming",
+        "秋光变奏曲(台)"
+      ],
+      "url": "https://movie.douban.com/subject/36639612/",
+      "cover": "data/posters/36639612.jpg",
+      "year": "2024",
+      "mark_date": "2026-11-30",
+      "rating": 0,
+      "comment": "",
+      "countries": [
+        "法国"
+      ],
+      "genres": [
+        "剧情"
+      ],
+      "languages": [
+        "法语"
+      ],
+      "runtime": "104分钟",
+      "intro_raw": "2024-09-21(圣塞巴斯蒂安电影节) / 2024-09-30(平遥国际电影展) / 2024-10-02(法国) / 海伦·文森特 / 若西安·巴拉斯科 / 露德温·塞尼耶 / 皮埃尔·洛廷 / 加朗·厄洛斯 / 索菲·吉耶曼 / 马立克·兹迪 / 保罗·博雷佩雷 / 斯迪基·巴卡巴 / 皮埃尔·科兹 / 法国 / 弗朗索瓦·欧容 / 104分钟 / 秋日何时来 / 剧情 / 弗朗索瓦·欧容 François Ozon / 菲利普·皮亚佐 Philippe Piazzo / 法语",
+      "people": [
+        "海伦·文森特",
+        "若西安·巴拉斯科",
+        "露德温·塞尼耶",
+        "皮埃尔·洛廷",
+        "加朗·厄洛斯",
+        "索菲·吉耶曼",
+        "马立克·兹迪",
+        "保罗·博雷佩雷",
+        "斯迪基·巴卡巴",
+        "皮埃尔·科兹",
+        "弗朗索瓦·欧容",
+        "秋日何时来",
+        "弗朗索瓦·欧容 François Ozon",
+        "菲利普·皮亚佐 Philippe Piazzo"
+      ],
+      "cover_remote": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2914011396.jpg"
+    },
     {
       "id": "5279593",
       "cid": "4997325079",
