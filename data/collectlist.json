@@ -2,10 +2,61 @@
   "user": "141769761",
   "type": "collect",
   "label": "看过",
-  "total_declared": 814,
-  "fetched": 812,
-  "fetched_at": "2026-12-07T07:15:35+0000",
+  "total_declared": 815,
+  "fetched": 813,
+  "fetched_at": "2026-12-08T10:28:59+0000",
   "movies": [
+    {
+      "id": "24695390",
+      "cid": "5008194340",
+      "title": "我们假期做了什么",
+      "aka": [
+        "What We Did On Our Holiday",
+        "探亲之夏 [可播放]"
+      ],
+      "url": "https://movie.douban.com/subject/24695390/",
+      "cover": "data/posters/24695390.jpg",
+      "year": "2014",
+      "mark_date": "2026-12-07",
+      "rating": 4,
+      "comment": "谁不想要一场Viking funeral",
+      "countries": [
+        "英国"
+      ],
+      "genres": [
+        "剧情",
+        "喜剧"
+      ],
+      "languages": [
+        "英语",
+        "汉语普通话",
+        "法语"
+      ],
+      "runtime": "95分钟",
+      "intro_raw": "2014-09-26(英国) / 裴淳华 / 大卫·田纳特 / 比利·康诺利 / 本·米勒 / 阿米莉亚·布摩 / 艾米莉亚·琼斯 / 鲍比·斯莫德里奇 / 西莉亚·伊姆里 / 安妮特·克罗斯比 / 罗恩·多纳基 / 英国 / www.bbc.co.uk/bbcfilms/film/what_we_did_on_our_holiday / 安迪·汉密尔顿 / 盖·简金 / 95分钟 / 我们假期做了什么 / 剧情 / 喜剧 / 安迪·汉密尔顿 Andy Hamilton / 盖·简金 Guy Jenkin / 英语 / 汉语普通话 / 法语",
+      "people": [
+        "裴淳华",
+        "大卫·田纳特",
+        "比利·康诺利",
+        "本·米勒",
+        "阿米莉亚·布摩",
+        "艾米莉亚·琼斯",
+        "鲍比·斯莫德里奇",
+        "西莉亚·伊姆里",
+        "安妮特·克罗斯比",
+        "罗恩·多纳基",
+        "www.bbc.co.uk",
+        "bbcfilms",
+        "film",
+        "what_we_did_on_our_holiday",
+        "安迪·汉密尔顿",
+        "盖·简金",
+        "我们假期做了什么",
+        "安迪·汉密尔顿 Andy Hamilton",
+        "盖·简金 Guy Jenkin"
+      ],
+      "cover_remote": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2317662829.jpg"
+    },
     {
       "id": "1302827",
       "cid": "5002220067",
@@ -255,14 +306,13 @@
       ],
       "genres": [
         "剧情",
-        "历史",
-        "同性"
+        "历史"
       ],
       "languages": [
         "西班牙语"
       ],
       "runtime": "160分钟",
-      "intro_raw": "2026-05-21(戛纳电影节) / 2026-09-25(西班牙) / 2026-12-16(法国) / 吉塔里卡·德拉富恩特 / 米格尔·贝尔纳尔德阿尤 / 米洛·基菲斯 / 卡洛斯·冈萨雷斯 / 佩内洛普·克鲁兹 / 纳塔利娅·德·莫利纳 / 安东尼奥·德·拉·托雷 / 格伦·克洛斯 / 洛拉·杜埃尼亚斯 / 胡里奥·托雷斯 / 西班牙 / 法国 / 哈维尔·安布罗希 / 哈维尔·卡尔沃 / 160分钟 / 黑球 / 剧情 / 历史 / 同性 / 哈维尔·安布罗希 Javier Ambrossi / 哈维尔·卡尔沃 Javier Calvo / Alberto Conejero / 西班牙语",
+      "intro_raw": "2026-05-21(戛纳电影节) / 2026-09-25(西班牙) / 2026-12-16(法国) / 吉塔里卡·德拉富恩特 / 米格尔·贝尔纳尔德阿尤 / 米洛·基菲斯 / 卡洛斯·冈萨雷斯 / 佩内洛普·克鲁兹 / 纳塔利娅·德·莫利纳 / 安东尼奥·德·拉·托雷 / 格伦·克洛斯 / 洛拉·杜埃尼亚斯 / 胡里奥·托雷斯 / 西班牙 / 法国 / 哈维尔·安布罗希 / 哈维尔·卡尔沃 / 160分钟 / 黑球 / 剧情 / 历史 / 哈维尔·安布罗希 Javier Ambrossi / 哈维尔·卡尔沃 Javier Calvo / Alberto Conejero / 西班牙语",
       "people": [
         "吉塔里卡·德拉富恩特",
         "米格尔·贝尔纳尔德阿尤",
