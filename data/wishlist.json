@@ -2,10 +2,103 @@
   "user": "141769761",
   "type": "wish",
   "label": "想看",
-  "total_declared": 432,
-  "fetched": 423,
-  "fetched_at": "2026-12-08T10:26:30+0000",
+  "total_declared": 434,
+  "fetched": 425,
+  "fetched_at": "2026-12-09T10:32:12+0000",
   "movies": [
+    {
+      "id": "36907232",
+      "cid": "5009494346",
+      "title": "首演",
+      "aka": [
+        "The Debut",
+        "No One Cares",
+        "Chloe"
+      ],
+      "url": "https://movie.douban.com/subject/36907232/",
+      "cover": "data/posters/36907232.jpg",
+      "year": "2026",
+      "mark_date": "2026-12-08",
+      "rating": 0,
+      "comment": "",
+      "countries": [
+        "美国"
+      ],
+      "genres": [
+        "剧情",
+        "喜剧",
+        "歌舞"
+      ],
+      "languages": [
+        "英语"
+      ],
+      "runtime": "105分钟",
+      "intro_raw": "2026-09-05(特柳赖德电影节) / 2026-12-11(美国点映) / 2026-12-25(美国) / 朱丽安·摩尔 / 保罗·吉亚玛提 / 海莉·贝利 / 杰西·艾森伯格 / 卡拉·布欧诺 / 克雷格·比尔克 / Eldar Isgandarov / 伯纳黛特·彼得斯 / 斯蒂芬·阿德利·葛尔盖 / 苏珊·布洛马特 / 美国 / 杰西·艾森伯格 / 105分钟 / 首演 / 剧情 / 喜剧 / 歌舞 / 杰西·艾森伯格 Jesse Eisenberg / 英语",
+      "people": [
+        "朱丽安·摩尔",
+        "保罗·吉亚玛提",
+        "海莉·贝利",
+        "杰西·艾森伯格",
+        "卡拉·布欧诺",
+        "克雷格·比尔克",
+        "Eldar Isgandarov",
+        "伯纳黛特·彼得斯",
+        "斯蒂芬·阿德利·葛尔盖",
+        "苏珊·布洛马特",
+        "杰西·艾森伯格",
+        "首演",
+        "杰西·艾森伯格 Jesse Eisenberg"
+      ],
+      "cover_remote": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2937389856.jpg"
+    },
+    {
+      "id": "22733673",
+      "cid": "5009469910",
+      "title": "星运里的错",
+      "aka": [
+        "The Fault in Our Stars",
+        "生命中的美好缺憾(港",
+        "台)",
+        "命运的错 [可播放]"
+      ],
+      "url": "https://movie.douban.com/subject/22733673/",
+      "cover": "data/posters/22733673.jpg",
+      "year": "2014",
+      "mark_date": "2026-12-08",
+      "rating": 0,
+      "comment": "",
+      "countries": [
+        "美国"
+      ],
+      "genres": [
+        "剧情",
+        "爱情"
+      ],
+      "languages": [
+        "英语"
+      ],
+      "runtime": "126分钟",
+      "intro_raw": "2014-06-06(美国) / 谢琳·伍德蕾 / 安塞尔·艾尔高特 / 纳特·沃尔夫 / 劳拉·邓恩 / 山姆·特拉梅尔 / 威廉·达福 / 洛特·弗贝克 / 安娜·德拉·克鲁兹 / 兰迪·科维茨 / 大卫·惠伦 / 美国 / 约什·布恩 / 126分钟 / 133分钟(加长版) / 星运里的错 / 剧情 / 爱情 / 斯科特·纽斯塔德 Scott Neustadter / 迈克尔·H·韦伯 Michael H. Weber / 约翰·格林 John Green / 英语",
+      "people": [
+        "谢琳·伍德蕾",
+        "安塞尔·艾尔高特",
+        "纳特·沃尔夫",
+        "劳拉·邓恩",
+        "山姆·特拉梅尔",
+        "威廉·达福",
+        "洛特·弗贝克",
+        "安娜·德拉·克鲁兹",
+        "兰迪·科维茨",
+        "大卫·惠伦",
+        "约什·布恩",
+        "133分钟(加长版)",
+        "星运里的错",
+        "斯科特·纽斯塔德 Scott Neustadter",
+        "迈克尔·H·韦伯 Michael H. Weber",
+        "约翰·格林 John Green"
+      ],
+      "cover_remote": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2197680919.jpg"
+    },
     {
       "id": "36639612",
       "cid": "5002224702",
