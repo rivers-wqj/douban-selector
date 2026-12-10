@@ -4,7 +4,7 @@
   "label": "想看",
   "total_declared": 434,
   "fetched": 425,
-  "fetched_at": "2026-12-09T10:32:12+0000",
+  "fetched_at": "2026-12-10T13:51:01+0000",
   "movies": [
     {
       "id": "36907232",
@@ -14838,7 +14838,7 @@
       ],
       "url": "https://movie.douban.com/subject/1443651/",
       "cover": "data/posters/1443651.jpg",
-      "year": "1992",
+      "year": "1987",
       "mark_date": "2023-04-16",
       "rating": 0,
       "comment": "",
@@ -14851,7 +14851,7 @@
         "意大利语"
       ],
       "runtime": "128 分钟",
-      "intro_raw": "1992-01-24 / Fedora Barbieri / Ferruccio Furlanetto / 爱狄塔·格鲁贝罗娃 / Kathleen Kuhlmann / 卢奇亚诺·帕瓦罗蒂 / Ingvar Wixell / Bernd Weikl / 西德 / Jean-Pierre Ponnelle / 128 分钟 / 弄臣 / 剧情 / 音乐 / 维克多·雨果 Victor Hugo / 意大利语",
+      "intro_raw": "1987-05-08(法国) / 1992-01-24(英国) / Fedora Barbieri / Ferruccio Furlanetto / 爱狄塔·格鲁贝罗娃 / Kathleen Kuhlmann / 卢奇亚诺·帕瓦罗蒂 / Ingvar Wixell / Bernd Weikl / 西德 / Jean-Pierre Ponnelle / 128 分钟 / 弄臣 / 剧情 / 音乐 / 维克多·雨果 Victor Hugo / 意大利语",
       "people": [
         "Fedora Barbieri",
         "Ferruccio Furlanetto",
