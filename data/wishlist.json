@@ -4,7 +4,7 @@
   "label": "想看",
   "total_declared": 434,
   "fetched": 425,
-  "fetched_at": "2026-12-10T13:51:01+0000",
+  "fetched_at": "2026-12-11T14:22:34+0000",
   "movies": [
     {
       "id": "36907232",
@@ -12,8 +12,8 @@
       "title": "首演",
       "aka": [
         "The Debut",
-        "No One Cares",
-        "Chloe"
+        "出道即天后(台)",
+        "No One Cares"
       ],
       "url": "https://movie.douban.com/subject/36907232/",
       "cover": "data/posters/36907232.jpg",
