@@ -2,9 +2,9 @@
   "user": "141769761",
   "type": "wish",
   "label": "想看",
-  "total_declared": 434,
-  "fetched": 425,
-  "fetched_at": "2026-12-13T12:35:22+0000",
+  "total_declared": 433,
+  "fetched": 424,
+  "fetched_at": "2026-12-14T13:16:43+0000",
   "movies": [
     {
       "id": "36907232",
@@ -4144,8 +4144,7 @@
       "genres": [
         "剧情",
         "爱情",
-        "悬疑",
-        "情色"
+        "悬疑"
       ],
       "languages": [
         "英语",
@@ -4155,7 +4154,7 @@
         "意大利语"
       ],
       "runtime": "118分钟",
-      "intro_raw": "1996-03-29(意大利) / 丽芙·泰勒 / 杰瑞米·艾恩斯 / 西妮德·库萨克 / 让·马莱 / 多纳尔·麦卡恩 / D·W·莫菲特 / 斯特法尼娅·桑德雷莉 / 蕾切尔·薇兹 / 卡洛·切基 / 约瑟夫·费因斯 / 意大利 / 法国 / 英国 / 贝纳尔多·贝托鲁奇 / 118分钟 / 偷香 / 剧情 / 爱情 / 悬疑 / 情色 / 贝纳尔多·贝托鲁奇 Bernardo Bertolucci / 苏珊·米诺特 Susan Minot / 英语 / 法语 / 德语 / 西班牙语 / 意大利语",
+      "intro_raw": "1996-03-29(意大利) / 丽芙·泰勒 / 杰瑞米·艾恩斯 / 西妮德·库萨克 / 让·马莱 / 多纳尔·麦卡恩 / D·W·莫菲特 / 斯特法尼娅·桑德雷莉 / 蕾切尔·薇兹 / 卡洛·切基 / 约瑟夫·费因斯 / 意大利 / 法国 / 英国 / 贝纳尔多·贝托鲁奇 / 118分钟 / 偷香 / 剧情 / 爱情 / 悬疑 / 贝纳尔多·贝托鲁奇 Bernardo Bertolucci / 苏珊·米诺特 Susan Minot / 英语 / 法语 / 德语 / 西班牙语 / 意大利语",
       "people": [
         "丽芙·泰勒",
         "杰瑞米·艾恩斯",
@@ -10129,49 +10128,6 @@
       "cover_remote": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2167417884.jpg"
     },
     {
-      "id": "1292056",
-      "cid": "3928793133",
-      "title": "蝴蝶",
-      "aka": [
-        "Le papillon",
-        "The Butterfly [可播放]"
-      ],
-      "url": "https://movie.douban.com/subject/1292056/",
-      "cover": "data/posters/1292056.jpg",
-      "year": "2002",
-      "mark_date": "2023-09-11",
-      "rating": 0,
-      "comment": "",
-      "countries": [
-        "法国"
-      ],
-      "genres": [
-        "剧情",
-        "儿童",
-        "喜剧"
-      ],
-      "languages": [
-        "法语"
-      ],
-      "runtime": "85分钟",
-      "intro_raw": "2002-12-18(法国) / 米歇尔·塞罗尔 / 柯莱儿·布翁尼许 / 娜德·蒂约 / 奥黛丽·玛丽奥 / 弗朗索瓦·米肖 / 海伦·伊利 / 伊蒂格·斯特凡 / 弗兰克·亚德里安 / 曾健勇 / 法国 / 费利普·弥勒 / 85分钟 / 蝴蝶 / 剧情 / 儿童 / 喜剧 / 菲利普·穆伊尔 Philippe Muyl / 法语",
-      "people": [
-        "米歇尔·塞罗尔",
-        "柯莱儿·布翁尼许",
-        "娜德·蒂约",
-        "奥黛丽·玛丽奥",
-        "弗朗索瓦·米肖",
-        "海伦·伊利",
-        "伊蒂格·斯特凡",
-        "弗兰克·亚德里安",
-        "曾健勇",
-        "费利普·弥勒",
-        "蝴蝶",
-        "菲利普·穆伊尔 Philippe Muyl"
-      ],
-      "cover_remote": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2464686077.jpg"
-    },
-    {
       "id": "1298517",
       "cid": "3924716756",
       "title": "屋顶上的小提琴手",
@@ -10999,7 +10955,7 @@
         "陈凯歌 Kaige Chen",
         "王培公 Peigong Wang"
       ],
-      "cover_remote": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2457792306.jpg"
+      "cover_remote": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2158810723.jpg"
     },
     {
       "id": "1797176",

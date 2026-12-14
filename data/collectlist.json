@@ -2,10 +2,99 @@
   "user": "141769761",
   "type": "collect",
   "label": "看过",
-  "total_declared": 815,
-  "fetched": 813,
-  "fetched_at": "2026-12-13T12:38:42+0000",
+  "total_declared": 817,
+  "fetched": 815,
+  "fetched_at": "2026-12-14T13:20:32+0000",
   "movies": [
+    {
+      "id": "34982759",
+      "cid": "5013829088",
+      "title": "玫瑰岛的不可思议的历史",
+      "aka": [
+        "L&#39;incredibile storia dell&#39;Isola delle Rose",
+        "玫瑰岛",
+        "Rose Island"
+      ],
+      "url": "https://movie.douban.com/subject/34982759/",
+      "cover": "data/posters/34982759.jpg",
+      "year": "2020",
+      "mark_date": "2026-12-14",
+      "rating": 5,
+      "comment": "just love it ！",
+      "countries": [
+        "意大利"
+      ],
+      "genres": [
+        "喜剧"
+      ],
+      "languages": [
+        "意大利语",
+        "法语",
+        "德语"
+      ],
+      "runtime": "119分钟",
+      "intro_raw": "2020-12-09(意大利网络) / 埃利奥·杰曼诺 / 莱昂纳多·利迪 / 马蒂尔达·德·安杰利斯 / 汤姆·弗拉席亚 / 卢卡·津加雷蒂 / 法布里齐奥·本蒂沃利奥 / 弗朗索瓦·克鲁塞 / 布鲁诺·古里 / 阿斯卡尼奥·巴尔博 / 法布里齐奥·隆吉奥内 / 意大利 / 希德尼·希比利亚 / 119分钟 / 玫瑰岛的不可思议的历史 / 喜剧 / 弗朗塞斯卡·马尼里 Francesca Manieri / 希德尼·希比利亚 Sydney Sibilia / 意大利语 / 法语 / 德语",
+      "people": [
+        "埃利奥·杰曼诺",
+        "莱昂纳多·利迪",
+        "马蒂尔达·德·安杰利斯",
+        "汤姆·弗拉席亚",
+        "卢卡·津加雷蒂",
+        "法布里齐奥·本蒂沃利奥",
+        "弗朗索瓦·克鲁塞",
+        "布鲁诺·古里",
+        "阿斯卡尼奥·巴尔博",
+        "法布里齐奥·隆吉奥内",
+        "希德尼·希比利亚",
+        "玫瑰岛的不可思议的历史",
+        "弗朗塞斯卡·马尼里 Francesca Manieri",
+        "希德尼·希比利亚 Sydney Sibilia"
+      ],
+      "cover_remote": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2624341545.jpg"
+    },
+    {
+      "id": "1292056",
+      "cid": "3928793133",
+      "title": "蝴蝶",
+      "aka": [
+        "Le papillon",
+        "The Butterfly [可播放]"
+      ],
+      "url": "https://movie.douban.com/subject/1292056/",
+      "cover": "data/posters/1292056.jpg",
+      "year": "2002",
+      "mark_date": "2026-12-13",
+      "rating": 4,
+      "comment": "",
+      "countries": [
+        "法国"
+      ],
+      "genres": [
+        "剧情",
+        "儿童",
+        "喜剧"
+      ],
+      "languages": [
+        "法语"
+      ],
+      "runtime": "85分钟",
+      "intro_raw": "2002-12-18(法国) / 米歇尔·塞罗尔 / 柯莱儿·布翁尼许 / 娜德·蒂约 / 奥黛丽·玛丽奥 / 弗朗索瓦·米肖 / 海伦·伊利 / 伊蒂格·斯特凡 / 弗兰克·亚德里安 / 曾健勇 / 法国 / 费利普·弥勒 / 85分钟 / 蝴蝶 / 剧情 / 儿童 / 喜剧 / 菲利普·穆伊尔 Philippe Muyl / 法语",
+      "people": [
+        "米歇尔·塞罗尔",
+        "柯莱儿·布翁尼许",
+        "娜德·蒂约",
+        "奥黛丽·玛丽奥",
+        "弗朗索瓦·米肖",
+        "海伦·伊利",
+        "伊蒂格·斯特凡",
+        "弗兰克·亚德里安",
+        "曾健勇",
+        "费利普·弥勒",
+        "蝴蝶",
+        "菲利普·穆伊尔 Philippe Muyl"
+      ],
+      "cover_remote": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2464686077.jpg"
+    },
     {
       "id": "24695390",
       "cid": "5008194340",
@@ -30780,7 +30869,7 @@
         "英语"
       ],
       "runtime": "115分钟",
-      "intro_raw": "2016-10-25(英国) / 2016-11-04(中国大陆) / 2016-11-04(美国) / 本尼迪克特·康伯巴奇 / 蒂尔达·斯文顿 / 麦斯·米科尔森 / 切瓦特·埃加福 / 瑞秋·麦克亚当斯 / 迈克尔·斯图巴 / 王汉斌 / 本杰明·布拉特 / 斯科特·阿金斯 / 莎拉·费希恩 / 美国 / 斯科特·德瑞克森 / 詹姆斯·古恩 / 115分钟 / 奇异博士 / 动作 / 奇幻 / 冒险 / 史蒂夫·迪特寇 Steve Ditko / 托马斯·迪恩·唐纳利 Thomas Dean Donnelly / 斯坦·李 Stan Lee / 乔·斯派茨 Jon Spaihts / Joshua Oppenheimer / 英语",
+      "intro_raw": "2016-10-25(英国) / 2016-11-04(中国大陆) / 2016-11-04(美国) / 本尼迪克特·康伯巴奇 / 蒂尔达·斯文顿 / 麦斯·米科尔森 / 切瓦特·埃加福 / 瑞秋·麦克亚当斯 / 迈克尔·斯图巴 / 王汉斌 / 本杰明·布拉特 / 斯科特·阿金斯 / 莎拉·费希恩 / 美国 / 斯科特·德瑞克森 / 115分钟 / 奇异博士 / 动作 / 奇幻 / 冒险 / 史蒂夫·迪特寇 Steve Ditko / 托马斯·迪恩·唐纳利 Thomas Dean Donnelly / 斯坦·李 Stan Lee / 乔·斯派茨 Jon Spaihts / Joshua Oppenheimer / 英语",
       "people": [
         "本尼迪克特·康伯巴奇",
         "蒂尔达·斯文顿",
@@ -30793,7 +30882,6 @@
         "斯科特·阿金斯",
         "莎拉·费希恩",
         "斯科特·德瑞克森",
-        "詹姆斯·古恩",
         "奇异博士",
         "史蒂夫·迪特寇 Steve Ditko",
         "托马斯·迪恩·唐纳利 Thomas Dean Donnelly",
