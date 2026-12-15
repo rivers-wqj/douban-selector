@@ -2,10 +2,55 @@
   "user": "141769761",
   "type": "wish",
   "label": "想看",
-  "total_declared": 433,
-  "fetched": 424,
-  "fetched_at": "2026-12-14T13:16:43+0000",
+  "total_declared": 434,
+  "fetched": 425,
+  "fetched_at": "2026-12-15T19:01:17+0000",
   "movies": [
+    {
+      "id": "30232256",
+      "cid": "5014314719",
+      "title": "町田君的世界",
+      "aka": [
+        "町田くんの世界",
+        "Almost a Miracle"
+      ],
+      "url": "https://movie.douban.com/subject/30232256/",
+      "cover": "data/posters/30232256.jpg",
+      "year": "2019",
+      "mark_date": "2026-12-15",
+      "rating": 0,
+      "comment": "",
+      "countries": [
+        "日本"
+      ],
+      "genres": [
+        "剧情"
+      ],
+      "languages": [
+        "日语"
+      ],
+      "runtime": "119分钟",
+      "intro_raw": "2019-06-07(日本) / 细田佳央太 / 关水渚 / 岩田刚典 / 高畑充希 / 前田敦子 / 仲野太贺 / 池松壮亮 / 户田惠梨香 / 佐藤浩市 / 北村有起哉 / 日本 / machidakun-movie.jp / 石井裕也 / 119分钟 / 町田君的世界 / 剧情 / 片冈翔 Sho Kataoka / 石井裕也 Yûya Ishii / 安藤雪 Yuki Andô / 日语",
+      "people": [
+        "细田佳央太",
+        "关水渚",
+        "岩田刚典",
+        "高畑充希",
+        "前田敦子",
+        "仲野太贺",
+        "池松壮亮",
+        "户田惠梨香",
+        "佐藤浩市",
+        "北村有起哉",
+        "machidakun-movie.jp",
+        "石井裕也",
+        "町田君的世界",
+        "片冈翔 Sho Kataoka",
+        "石井裕也 Yûya Ishii",
+        "安藤雪 Yuki Andô"
+      ],
+      "cover_remote": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2551321975.jpg"
+    },
     {
       "id": "36907232",
       "cid": "5009494346",
