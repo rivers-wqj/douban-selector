@@ -4,7 +4,7 @@
   "label": "想看",
   "total_declared": 434,
   "fetched": 425,
-  "fetched_at": "2026-12-21T04:49:08+0000",
+  "fetched_at": "2026-12-22T06:02:35+0000",
   "movies": [
     {
       "id": "30232256",
@@ -6903,14 +6903,14 @@
       ],
       "genres": [
         "剧情",
-        "情色"
+        "奇幻"
       ],
       "languages": [
         "法语",
         "西班牙语"
       ],
       "runtime": "101 分钟",
-      "intro_raw": "1967-05-24(法国) / 凯瑟琳·德纳芙 / 让·索雷尔 / 米歇尔·皮科利 / 吉内瓦维·佩吉 / 皮埃尔·克里蒙地 / 弗兰西丝·法比安 / 玛莎·梅赫勒 / 穆尼 / 玛丽亚·拉图尔 / 克洛德·塞瓦尔 / 法国 / 意大利 / 路易斯·布努埃尔 / 101 分钟 / 白日美人 / 剧情 / 情色 / 路易斯·布努埃尔 Luis Buñuel / 让-克洛德·卡里埃 Jean-Claude Carrière / 约瑟夫·克塞尔 Joseph Kessel / 法语 / 西班牙语",
+      "intro_raw": "1967-05-24(法国) / 凯瑟琳·德纳芙 / 让·索雷尔 / 米歇尔·皮科利 / 吉内瓦维·佩吉 / 皮埃尔·克里蒙地 / 弗兰西丝·法比安 / 玛莎·梅赫勒 / 穆尼 / 玛丽亚·拉图尔 / 克洛德·塞瓦尔 / 法国 / 意大利 / 路易斯·布努埃尔 / 101 分钟 / 白日美人 / 剧情 / 奇幻 / 路易斯·布努埃尔 Luis Buñuel / 让-克洛德·卡里埃 Jean-Claude Carrière / 约瑟夫·克塞尔 Joseph Kessel / 法语 / 西班牙语",
       "people": [
         "凯瑟琳·德纳芙",
         "让·索雷尔",
@@ -12600,7 +12600,7 @@
         "三宅唱 Sho Miyake",
         "酒井雅秋 Masaaki Sakai"
       ],
-      "cover_remote": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2880417435.jpg"
+      "cover_remote": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2887402705.jpg"
     },
     {
       "id": "1401245",
