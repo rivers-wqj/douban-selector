@@ -4,7 +4,7 @@
   "label": "想看",
   "total_declared": 434,
   "fetched": 425,
-  "fetched_at": "2026-12-22T06:02:35+0000",
+  "fetched_at": "2026-12-23T05:27:22+0000",
   "movies": [
     {
       "id": "30232256",
@@ -501,7 +501,7 @@
       "aka": [
         "De battre mon coeur s&#39;est arrêté",
         "我心跳跃",
-        "心跳停顿 [可播放]"
+        "心跳停顿"
       ],
       "url": "https://movie.douban.com/subject/1309066/",
       "cover": "data/posters/1309066.jpg",
@@ -2891,7 +2891,7 @@
       "title": "花神咖啡馆的情人们",
       "aka": [
         "Les amants du Flore",
-        "花神咖啡馆的情人们 [可播放]"
+        "花神咖啡馆的情人们"
       ],
       "url": "https://movie.douban.com/subject/1935146/",
       "cover": "data/posters/1935146.jpg",
@@ -3171,7 +3171,7 @@
       "aka": [
         "Demain tout commence",
         "闪亮的明天(港)",
-        "最美丽的意外(台) [可播放]"
+        "最美丽的意外(台)"
       ],
       "url": "https://movie.douban.com/subject/26668283/",
       "cover": "data/posters/26668283.jpg",
@@ -3223,7 +3223,7 @@
       "aka": [
         "Le dîner de cons",
         "傻瓜晚宴",
-        "傻瓜晚餐会 [可播放]"
+        "傻瓜晚餐会"
       ],
       "url": "https://movie.douban.com/subject/1306472/",
       "cover": "data/posters/1306472.jpg",
@@ -3612,7 +3612,7 @@
       "aka": [
         "Céline et Julie vont en bateau",
         "塞琳和朱莉出航记",
-        "Celine and Julie Go Boating [可播放]"
+        "Celine and Julie Go Boating"
       ],
       "url": "https://movie.douban.com/subject/1418141/",
       "cover": "data/posters/1418141.jpg",
@@ -3990,7 +3990,7 @@
       "aka": [
         "鋼の錬金術師 FULLMETAL ALCHEMIST",
         "钢之炼金术师 FULLMETAL ALCHEMIST",
-        "钢之炼金术师2009 [可播放]"
+        "钢之炼金术师2009"
       ],
       "url": "https://movie.douban.com/subject/3430169/",
       "cover": "data/posters/3430169.jpg",
@@ -4358,7 +4358,7 @@
         "安德烈·祖拉斯基 Andrzej Zulawski",
         "弗雷德里克·塔滕 Frederic Tuten"
       ],
-      "cover_remote": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2604314064.jpg"
+      "cover_remote": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2881761223.jpg"
     },
     {
       "id": "5110266",
@@ -4387,7 +4387,7 @@
         "俄语"
       ],
       "runtime": "48分钟",
-      "intro_raw": "1996(俄罗斯) / Evgeniya Dobrovolskaya / 德米特里·佩夫佐夫 / 米克哈尔·弗里蒙弗 / 德米特里·哈拉季扬 / 欧嘉·卡波 / 亚历山大·多莫加罗夫 / 谢尔盖·舍科廖夫 / 谢尔盖·尤尔斯基 / 弗拉基米尔·伊林 / 米哈依尔·波亚尔斯基 / 俄罗斯 / 亚历山大·米尤塔夫 / 48分钟 / 玛戈王后 / 剧情 / 传记 / 历史 / 爱情 / 大仲马 Alexandre Dumas / 俄语",
+      "intro_raw": "1996-09-07(俄罗斯) / Evgeniya Dobrovolskaya / 德米特里·佩夫佐夫 / 米克哈尔·弗里蒙弗 / 德米特里·哈拉季扬 / 欧嘉·卡波 / 亚历山大·多莫加罗夫 / 谢尔盖·舍科廖夫 / 谢尔盖·尤尔斯基 / 弗拉基米尔·伊林 / 米哈依尔·波亚尔斯基 / 俄罗斯 / 亚历山大·米尤塔夫 / 48分钟 / 玛戈王后 / 剧情 / 传记 / 历史 / 爱情 / 大仲马 Alexandre Dumas / 俄语",
       "people": [
         "Evgeniya Dobrovolskaya",
         "德米特里·佩夫佐夫",
@@ -4758,7 +4758,7 @@
       "aka": [
         "مسافر",
         "Le Passager",
-        "Mossafer [可播放]"
+        "Mossafer"
       ],
       "url": "https://movie.douban.com/subject/1478142/",
       "cover": "data/posters/1478142.jpg",
@@ -6057,7 +6057,7 @@
       "aka": [
         "Fanny och Alexander",
         "芬妮与亚力山大",
-        "Fanny and Alexander [可播放]"
+        "Fanny and Alexander"
       ],
       "url": "https://movie.douban.com/subject/1292784/",
       "cover": "data/posters/1292784.jpg",
@@ -6701,8 +6701,7 @@
       "cid": "4068896892",
       "title": "丹麦女孩",
       "aka": [
-        "The Danish Girl",
-        "[可播放]"
+        "The Danish Girl"
       ],
       "url": "https://movie.douban.com/subject/3071604/",
       "cover": "data/posters/3071604.jpg",
@@ -7290,7 +7289,7 @@
       "title": "钢琴教师",
       "aka": [
         "La pianiste",
-        "The Piano Teacher [可播放]"
+        "The Piano Teacher"
       ],
       "url": "https://movie.douban.com/subject/1306730/",
       "cover": "data/posters/1306730.jpg",
@@ -9893,7 +9892,7 @@
       "aka": [
         "Abre los ojos",
         "变脸惊情(港)",
-        "睁开你的眼睛 [可播放]"
+        "睁开你的眼睛"
       ],
       "url": "https://movie.douban.com/subject/1301899/",
       "cover": "data/posters/1301899.jpg",
@@ -10084,7 +10083,7 @@
       "aka": [
         "Carne trémula",
         "颤抖的欲望(台)",
-        "活着的肉体 [可播放]"
+        "活着的肉体"
       ],
       "url": "https://movie.douban.com/subject/1302369/",
       "cover": "data/posters/1302369.jpg",
@@ -10136,7 +10135,7 @@
       "aka": [
         "Mandariinid",
         "橘子收成时(台)",
-        "橘子 [可播放]"
+        "橘子"
       ],
       "url": "https://movie.douban.com/subject/24869803/",
       "cover": "data/posters/24869803.jpg",
@@ -11974,8 +11973,7 @@
       "cid": "3831774376",
       "title": "记忆",
       "aka": [
-        "Memoria",
-        "[可播放]"
+        "Memoria"
       ],
       "url": "https://movie.douban.com/subject/30137576/",
       "cover": "data/posters/30137576.jpg",
@@ -12293,7 +12291,7 @@
       "aka": [
         "변호인",
         "逆权大状(港)",
-        "正义辩护人(台) [可播放]"
+        "正义辩护人(台)"
       ],
       "url": "https://movie.douban.com/subject/21937445/",
       "cover": "data/posters/21937445.jpg",
@@ -13657,7 +13655,7 @@
       "title": "纵横四海",
       "aka": [
         "縱橫四海",
-        "Once a Thief [可播放]"
+        "Once a Thief"
       ],
       "url": "https://movie.douban.com/subject/1295409/",
       "cover": "data/posters/1295409.jpg",
@@ -13921,7 +13919,7 @@
       "aka": [
         "L&#39;avenir",
         "从前·现在·将来(港)",
-        "爱情未来(台) [可播放]"
+        "爱情未来(台)"
       ],
       "url": "https://movie.douban.com/subject/26215216/",
       "cover": "data/posters/26215216.jpg",
@@ -14199,8 +14197,8 @@
       "title": "正发生",
       "aka": [
         "L&#39;Événement",
-        "正发生",
-        "Happening [可播放]"
+        "Happening",
+        "孕辱(港) [可播放]"
       ],
       "url": "https://movie.douban.com/subject/35318021/",
       "cover": "data/posters/35318021.jpg",
@@ -14218,7 +14216,7 @@
         "法语"
       ],
       "runtime": "100分钟",
-      "intro_raw": "2021-09-06(威尼斯电影节) / 2021-11-24(法国) / 安娜玛丽亚·沃特鲁梅 / 卡西·莫泰·克莱恩 / 卢安娜·巴杰拉米 / 露易丝·奥利-狄奎罗 / 路易丝·舍维约特 / 皮奥·马麦 / 桑德里娜·博内尔 / 安娜·穆格拉利斯 / 阿丽斯·德·朗克桑 / 法布里齐奥·隆吉奥内 / 法国 / 奥黛丽·迪万 / 100分钟 / 正发生 / 剧情 / 奥黛丽·迪万 Audrey Diwan / 玛西娅·罗马诺 Marcia Romano / 安妮·厄诺 Annie Ernaux / 法语",
+      "intro_raw": "2021-09-06(威尼斯电影节) / 2021-11-24(法国) / 安娜玛丽亚·沃特鲁梅 / 卡西·莫泰·克莱恩 / 卢安娜·巴杰拉米 / 露易丝·奥利-狄奎罗 / 路易丝·舍维约特 / 皮奥·马麦 / 桑德里娜·博内尔 / 莉奥诺尔·奥伯森 / 安娜·穆格拉利斯 / 西里尔·梅茨格 / 法国 / 奥黛丽·迪万 / 100分钟 / 正发生 / 剧情 / 玛西娅·罗马诺 Marcia Romano / 奥黛丽·迪万 Audrey Diwan / 安妮·埃尔诺 Annie Ernaux / 安妮・蓓蕾丝特 / 爱丽丝·吉拉德 Alice Girard / 法语",
       "people": [
         "安娜玛丽亚·沃特鲁梅",
         "卡西·莫泰·克莱恩",
@@ -14227,14 +14225,16 @@
         "路易丝·舍维约特",
         "皮奥·马麦",
         "桑德里娜·博内尔",
+        "莉奥诺尔·奥伯森",
         "安娜·穆格拉利斯",
-        "阿丽斯·德·朗克桑",
-        "法布里齐奥·隆吉奥内",
+        "西里尔·梅茨格",
         "奥黛丽·迪万",
         "正发生",
-        "奥黛丽·迪万 Audrey Diwan",
         "玛西娅·罗马诺 Marcia Romano",
-        "安妮·厄诺 Annie Ernaux"
+        "奥黛丽·迪万 Audrey Diwan",
+        "安妮·埃尔诺 Annie Ernaux",
+        "安妮・蓓蕾丝特",
+        "爱丽丝·吉拉德 Alice Girard"
       ],
       "cover_remote": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2872897338.jpg"
     },
@@ -14466,7 +14466,7 @@
       "aka": [
         "Höstsonaten",
         "秋天奏鸣曲",
-        "秋光奏鸣曲 [可播放]"
+        "秋光奏鸣曲"
       ],
       "url": "https://movie.douban.com/subject/1297268/",
       "cover": "data/posters/1297268.jpg",
@@ -14960,7 +14960,7 @@
       "aka": [
         "Her",
         "触不到的她(港)",
-        "云端情人(台) [可播放]"
+        "云端情人(台)"
       ],
       "url": "https://movie.douban.com/subject/6722879/",
       "cover": "data/posters/6722879.jpg",
@@ -16704,8 +16704,7 @@
       "cid": "2434163027",
       "title": "彩虹照耀",
       "aka": [
-        "A Shine of Rainbows",
-        "[可播放]"
+        "A Shine of Rainbows"
       ],
       "url": "https://movie.douban.com/subject/3750554/",
       "cover": "data/posters/3750554.jpg",
@@ -16750,7 +16749,7 @@
       "aka": [
         "Второе рождение Поднебесной. Китай глазами советских операторов",
         "中国的重生：苏联摄影师眼中的中国",
-        "重生：苏联摄影师眼中的中国 [可播放]"
+        "重生：苏联摄影师眼中的中国"
       ],
       "url": "https://movie.douban.com/subject/34834426/",
       "cover": "data/posters/34834426.jpg",
@@ -18502,8 +18501,7 @@
       "cid": "1643994615",
       "title": "真幌站前番外地",
       "aka": [
-        "まほろ駅前番外地",
-        "[可播放]"
+        "まほろ駅前番外地"
       ],
       "url": "https://movie.douban.com/subject/10553029/",
       "cover": "data/posters/10553029.jpg",
@@ -18803,7 +18801,7 @@
       "title": "日日是好日",
       "aka": [
         "每天都是好日子",
-        "天天是个好日子 [可播放]"
+        "天天是个好日子"
       ],
       "url": "https://movie.douban.com/subject/27185563/",
       "cover": "data/posters/27185563.jpg",
