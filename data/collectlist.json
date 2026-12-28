@@ -2,10 +2,54 @@
   "user": "141769761",
   "type": "collect",
   "label": "看过",
-  "total_declared": 817,
-  "fetched": 815,
-  "fetched_at": "2026-12-25T05:18:54+0000",
+  "total_declared": 818,
+  "fetched": 816,
+  "fetched_at": "2026-12-28T05:34:17+0000",
   "movies": [
+    {
+      "id": "37496449",
+      "cid": "5023038049",
+      "title": "我不认识你、",
+      "aka": [
+        "私はあなたを知らない、",
+        "我不认识你",
+        "I Don’t Know You"
+      ],
+      "url": "https://movie.douban.com/subject/37496449/",
+      "cover": "data/posters/37496449.jpg",
+      "year": "2026",
+      "mark_date": "2026-12-25",
+      "rating": 3,
+      "comment": "ANA飞机上看完，剧情走向属实没想到，不如一开始就拍个爱情片。。。",
+      "countries": [
+        "日本"
+      ],
+      "genres": [
+        "剧情",
+        "家庭"
+      ],
+      "languages": [
+        "日语"
+      ],
+      "runtime": "125分钟",
+      "intro_raw": "2026-08-28(日本) / 坂口健太郎 / 早濑憩 / 堀田真由 / 仓田瑛茉 / 稻垣来泉 / 和田光沙 / 片山友希 / 畦田ひとみ / 田牧空 / 渡边真起子 / 日本 / 中野量太 / 125分钟 / 我不认识你、 / 剧情 / 家庭 / 中野量太 Ryota Nakano / 日语",
+      "people": [
+        "坂口健太郎",
+        "早濑憩",
+        "堀田真由",
+        "仓田瑛茉",
+        "稻垣来泉",
+        "和田光沙",
+        "片山友希",
+        "畦田ひとみ",
+        "田牧空",
+        "渡边真起子",
+        "中野量太",
+        "我不认识你、",
+        "中野量太 Ryota Nakano"
+      ],
+      "cover_remote": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2929531574.jpg"
+    },
     {
       "id": "34982759",
       "cid": "5013829088",
