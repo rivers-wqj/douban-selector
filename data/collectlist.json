@@ -2,10 +2,56 @@
   "user": "141769761",
   "type": "collect",
   "label": "看过",
-  "total_declared": 818,
-  "fetched": 816,
-  "fetched_at": "2026-12-28T05:34:17+0000",
+  "total_declared": 819,
+  "fetched": 817,
+  "fetched_at": "2026-12-29T06:38:22+0000",
   "movies": [
+    {
+      "id": "1298999",
+      "cid": "5025423153",
+      "title": "心动的感觉",
+      "aka": [
+        "L&#39;étudiante",
+        "女大学生",
+        "The Student"
+      ],
+      "url": "https://movie.douban.com/subject/1298999/",
+      "cover": "data/posters/1298999.jpg",
+      "year": "1988",
+      "mark_date": "2026-12-28",
+      "rating": 3,
+      "comment": "",
+      "countries": [
+        "法国",
+        "意大利"
+      ],
+      "genres": [
+        "喜剧",
+        "爱情"
+      ],
+      "languages": [
+        "法语"
+      ],
+      "runtime": "104分钟",
+      "intro_raw": "1988-10-05(法国) / 苏菲·玛索 / 文森特·林顿 / 伊丽莎白·维塔利 / 埃琳娜·庞贝 / 罗贝托阿提艾斯 / 珍妮苏雄 / Jacqueline Noëlle / 伊萨贝尔·科贝尔 / 安德烈·查泽尔 / 弗朗索瓦·欧容 / 法国 / 意大利 / 克洛德·皮诺托 / 104分钟 / 心动的感觉 / 喜剧 / 爱情 / 克洛德·皮诺托 Claude Pinoteau / 达妮埃尔·汤普森 Danièle Thompson / 法语",
+      "people": [
+        "苏菲·玛索",
+        "文森特·林顿",
+        "伊丽莎白·维塔利",
+        "埃琳娜·庞贝",
+        "罗贝托阿提艾斯",
+        "珍妮苏雄",
+        "Jacqueline Noëlle",
+        "伊萨贝尔·科贝尔",
+        "安德烈·查泽尔",
+        "弗朗索瓦·欧容",
+        "克洛德·皮诺托",
+        "心动的感觉",
+        "克洛德·皮诺托 Claude Pinoteau",
+        "达妮埃尔·汤普森 Danièle Thompson"
+      ],
+      "cover_remote": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2377321054.jpg"
+    },
     {
       "id": "37496449",
       "cid": "5023038049",
