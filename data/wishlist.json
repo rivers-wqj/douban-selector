@@ -2,10 +2,52 @@
   "user": "141769761",
   "type": "wish",
   "label": "想看",
-  "total_declared": 434,
-  "fetched": 425,
-  "fetched_at": "2026-12-29T06:34:15+0000",
+  "total_declared": 435,
+  "fetched": 426,
+  "fetched_at": "2026-12-30T05:39:51+0000",
   "movies": [
+    {
+      "id": "1308609",
+      "cid": "5026390417",
+      "title": "压路机和小提琴",
+      "aka": [
+        "Каток и скрипка",
+        "小提琴与压路机",
+        "压路机与小提琴 [可播放]"
+      ],
+      "url": "https://movie.douban.com/subject/1308609/",
+      "cover": "data/posters/1308609.jpg",
+      "year": "1961",
+      "mark_date": "2026-12-29",
+      "rating": 0,
+      "comment": "",
+      "countries": [
+        "苏联"
+      ],
+      "genres": [
+        "剧情",
+        "儿童"
+      ],
+      "languages": [
+        "俄语"
+      ],
+      "runtime": "46分钟",
+      "intro_raw": "1961-12-30(苏联) / 伊戈尔·福姆琴科 / 弗拉基米尔·扎曼斯基 / 玛丽娜·阿朱别伊 / 露德米拉·谢米奥诺娃 / 安东宁娜·马克西莫娃 / Aleksei Adzhubei / 苏联 / 安德烈·塔可夫斯基 / 46分钟 / 压路机和小提琴 / 剧情 / 儿童 / 安德烈·塔科夫斯基 Andrei Tarkovsky / 安德烈·康查洛夫斯基 Andrey Konchalovskiy / S. Bakhmetyeva / 俄语",
+      "people": [
+        "伊戈尔·福姆琴科",
+        "弗拉基米尔·扎曼斯基",
+        "玛丽娜·阿朱别伊",
+        "露德米拉·谢米奥诺娃",
+        "安东宁娜·马克西莫娃",
+        "Aleksei Adzhubei",
+        "安德烈·塔可夫斯基",
+        "压路机和小提琴",
+        "安德烈·塔科夫斯基 Andrei Tarkovsky",
+        "安德烈·康查洛夫斯基 Andrey Konchalovskiy",
+        "S. Bakhmetyeva"
+      ],
+      "cover_remote": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2649386346.jpg"
+    },
     {
       "id": "30232256",
       "cid": "5014314719",
@@ -58,7 +100,7 @@
       "aka": [
         "The Debut",
         "出道即天后(台)",
-        "No One Cares"
+        "叱咤劇場新力軍(港)"
       ],
       "url": "https://movie.douban.com/subject/36907232/",
       "cover": "data/posters/36907232.jpg",
