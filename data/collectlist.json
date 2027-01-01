@@ -2,10 +2,105 @@
   "user": "141769761",
   "type": "collect",
   "label": "看过",
-  "total_declared": 819,
-  "fetched": 817,
-  "fetched_at": "2026-12-31T05:45:47+0000",
+  "total_declared": 821,
+  "fetched": 819,
+  "fetched_at": "2027-01-01T06:04:15+0000",
   "movies": [
+    {
+      "id": "3072086",
+      "cid": "5028121159",
+      "title": "和莎莫的500天",
+      "aka": [
+        "(500) Days of Summer",
+        "心跳(500)天(港)",
+        "恋夏(500日)(台) [可播放]"
+      ],
+      "url": "https://movie.douban.com/subject/3072086/",
+      "cover": "data/posters/3072086.jpg",
+      "year": "2009",
+      "mark_date": "2027-01-01",
+      "rating": 3,
+      "comment": "",
+      "countries": [
+        "美国"
+      ],
+      "genres": [
+        "剧情",
+        "喜剧",
+        "爱情"
+      ],
+      "languages": [
+        "英语",
+        "法语",
+        "瑞典语"
+      ],
+      "runtime": "95分钟",
+      "intro_raw": "2009-01-17(圣丹斯电影节) / 2009-08-07(美国) / 约瑟夫·高登-莱维特 / 佐伊·丹斯切尔 / 吉奥弗瑞·阿伦德 / 科洛·葛蕾丝·莫瑞兹 / 马修·格雷·古柏勒 / 克拉克·格雷格 / 帕特里夏·贝尔彻 / 瑞秋·波士顿 / 敏卡·凯利 / 伊安·瑞德·科斯勒 / 美国 / www.foxsearchlight.com/500daysofsummer / 马克·韦布 / 95分钟 / 和莎莫的500天 / 剧情 / 喜剧 / 爱情 / 斯科特·纽斯塔德 Scott Neustadter / 迈克尔·H·韦伯 Michael H. Weber / 英语 / 法语 / 瑞典语",
+      "people": [
+        "约瑟夫·高登-莱维特",
+        "佐伊·丹斯切尔",
+        "吉奥弗瑞·阿伦德",
+        "科洛·葛蕾丝·莫瑞兹",
+        "马修·格雷·古柏勒",
+        "克拉克·格雷格",
+        "帕特里夏·贝尔彻",
+        "瑞秋·波士顿",
+        "敏卡·凯利",
+        "伊安·瑞德·科斯勒",
+        "www.foxsearchlight.com",
+        "500daysofsummer",
+        "马克·韦布",
+        "和莎莫的500天",
+        "斯科特·纽斯塔德 Scott Neustadter",
+        "迈克尔·H·韦伯 Michael H. Weber"
+      ],
+      "cover_remote": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p1344008448.jpg"
+    },
+    {
+      "id": "1297128",
+      "cid": "4047047865",
+      "title": "人人都说我爱你",
+      "aka": [
+        "Everyone Says I Love You",
+        "大家都说我爱你",
+        "为你唱情歌 [可播放]"
+      ],
+      "url": "https://movie.douban.com/subject/1297128/",
+      "cover": "data/posters/1297128.jpg",
+      "year": "1996",
+      "mark_date": "2027-01-01",
+      "rating": 3,
+      "comment": "",
+      "countries": [
+        "美国"
+      ],
+      "genres": [
+        "喜剧",
+        "歌舞",
+        "爱情"
+      ],
+      "languages": [
+        "英语"
+      ],
+      "runtime": "101分钟",
+      "intro_raw": "1996-09-20(塞萨洛尼基国际电影节) / 1997-01-17(美国) / 伍迪·艾伦 / 娜塔莎·雷昂 / 朱莉娅·罗伯茨 / 爱德华·诺顿 / 德鲁·巴里摩尔 / 蒂姆·罗斯 / 娜塔莉·波特曼 / 阿伦·阿尔达 / 盖比·霍夫曼 / 歌蒂·韩 / 美国 / 伍迪·艾伦 / 101分钟 / 人人都说我爱你 / 喜剧 / 歌舞 / 爱情 / 伍迪·艾伦 Woody Allen / 英语",
+      "people": [
+        "伍迪·艾伦",
+        "娜塔莎·雷昂",
+        "朱莉娅·罗伯茨",
+        "爱德华·诺顿",
+        "德鲁·巴里摩尔",
+        "蒂姆·罗斯",
+        "娜塔莉·波特曼",
+        "阿伦·阿尔达",
+        "盖比·霍夫曼",
+        "歌蒂·韩",
+        "伍迪·艾伦",
+        "人人都说我爱你",
+        "伍迪·艾伦 Woody Allen"
+      ],
+      "cover_remote": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2228938927.jpg"
+    },
     {
       "id": "1298999",
       "cid": "5025423153",
@@ -6827,7 +6922,7 @@
         "汉语普通话"
       ],
       "runtime": "55分钟",
-      "intro_raw": "1990-12(中国大陆) / 游本昌 / 黄宗洛 / 臧金生 / 金文蓓 / 姜若瑾 / 李连义 / 徐美玲 / 中国大陆 / 杨洁 / 55分钟 / 奇幻 / 古装 / 张挺 / 钟源 Yuan Zhong / 黄晃 / 汉语普通话",
+      "intro_raw": "1990-12(中国大陆) / 游本昌 / 黄宗洛 / 臧金生 / 金文蓓 / 姜若瑾 / 李连义 / 徐美玲 / 中国大陆 / 杨洁 / 游本昌 / 55分钟 / 奇幻 / 古装 / 张挺 / 钟源 Yuan Zhong / 黄晃 / 汉语普通话",
       "people": [
         "游本昌",
         "黄宗洛",
@@ -6837,6 +6932,7 @@
         "李连义",
         "徐美玲",
         "杨洁",
+        "游本昌",
         "张挺",
         "钟源 Yuan Zhong",
         "黄晃"
@@ -16240,12 +16336,12 @@
         "印地语"
       ],
       "runtime": "147分钟",
-      "intro_raw": "2023-10-27(印度) / 维克兰特·梅西 / 梅德哈·尚卡尔 / 普里耶修·查特奇 / Anant Joshi / Anshuman Pushkar / Geeta Agrawal Sharma / Harish Khanna / Sarita Joshi / Vikas Divyakirti / Abhishek Sengupta / 印度 / 维德胡·维诺德·乔普拉 / 147分钟 / 12年级的失败 / 剧情 / 传记 / 维德胡·维诺德·乔普拉 Vidhu Vinod Chopra / Jaskunwar Kohli / Anurag Pathak / Aayush Saxena / 印地语 / 马拉雅拉姆语 / 泰米尔语 / 泰卢固语 / 卡纳达语",
+      "intro_raw": "2023-10-27(印度) / 维克兰特·梅西 / 梅德哈·尚卡尔 / 普里耶修·查特奇 / 阿南特·乔希 / Anshuman Pushkar / Geeta Agrawal Sharma / Harish Khanna / Sarita Joshi / Vikas Divyakirti / Abhishek Sengupta / 印度 / 维德胡·维诺德·乔普拉 / 147分钟 / 12年级的失败 / 剧情 / 传记 / 维德胡·维诺德·乔普拉 Vidhu Vinod Chopra / Jaskunwar Kohli / Anurag Pathak / Aayush Saxena / 印地语 / 马拉雅拉姆语 / 泰米尔语 / 泰卢固语 / 卡纳达语",
       "people": [
         "维克兰特·梅西",
         "梅德哈·尚卡尔",
         "普里耶修·查特奇",
-        "Anant Joshi",
+        "阿南特·乔希",
         "Anshuman Pushkar",
         "Geeta Agrawal Sharma",
         "Harish Khanna",

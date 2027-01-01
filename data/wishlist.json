@@ -2,10 +2,193 @@
   "user": "141769761",
   "type": "wish",
   "label": "想看",
-  "total_declared": 435,
-  "fetched": 426,
-  "fetched_at": "2026-12-31T05:43:15+0000",
+  "total_declared": 438,
+  "fetched": 429,
+  "fetched_at": "2027-01-01T06:00:21+0000",
   "movies": [
+    {
+      "id": "24733428",
+      "cid": "5028134204",
+      "title": "心灵奇旅",
+      "aka": [
+        "Soul",
+        "灵魂奇遇记(港)",
+        "灵魂急转弯(台) [可播放]"
+      ],
+      "url": "https://movie.douban.com/subject/24733428/",
+      "cover": "data/posters/24733428.jpg",
+      "year": "2020",
+      "mark_date": "2027-01-01",
+      "rating": 0,
+      "comment": "",
+      "countries": [
+        "美国"
+      ],
+      "genres": [
+        "动画",
+        "奇幻",
+        "音乐"
+      ],
+      "languages": [
+        "英语"
+      ],
+      "runtime": "100分钟",
+      "intro_raw": "2020-10-11(伦敦电影节) / 2020-12-25(中国大陆/美国网络) / 杰米·福克斯 / 蒂娜·菲 / 菲利西亚·拉斯海德 / 阿米尔-卡利布·汤普森 / 戴维德·迪格斯 / 格拉汉姆·诺顿 / 瑞切尔·豪斯 / 艾莉丝·布拉加 / 理查德·艾欧阿德 / 唐尼尔·罗林斯 / 美国 / 彼特·道格特 / 凯普·鲍尔斯 / 100分钟 / 心灵奇旅 / 动画 / 奇幻 / 音乐 / 彼特·道格特 Pete Docter / 麦克·琼斯 Mike Jones / 坎普·鲍尔斯 Kemp Powers / 英语",
+      "people": [
+        "美国网络)",
+        "杰米·福克斯",
+        "蒂娜·菲",
+        "菲利西亚·拉斯海德",
+        "阿米尔-卡利布·汤普森",
+        "戴维德·迪格斯",
+        "格拉汉姆·诺顿",
+        "瑞切尔·豪斯",
+        "艾莉丝·布拉加",
+        "理查德·艾欧阿德",
+        "唐尼尔·罗林斯",
+        "彼特·道格特",
+        "凯普·鲍尔斯",
+        "心灵奇旅",
+        "彼特·道格特 Pete Docter",
+        "麦克·琼斯 Mike Jones",
+        "坎普·鲍尔斯 Kemp Powers"
+      ],
+      "cover_remote": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2595591069.jpg"
+    },
+    {
+      "id": "36995126",
+      "cid": "5027924133",
+      "title": "爱情抓马",
+      "aka": [
+        "The Drama",
+        "抓马恋人(台)",
+        "戏剧性婚礼(港)"
+      ],
+      "url": "https://movie.douban.com/subject/36995126/",
+      "cover": "data/posters/36995126.jpg",
+      "year": "2026",
+      "mark_date": "2026-12-31",
+      "rating": 0,
+      "comment": "",
+      "countries": [
+        "美国"
+      ],
+      "genres": [
+        "剧情",
+        "喜剧",
+        "爱情"
+      ],
+      "languages": [
+        "英语"
+      ],
+      "runtime": "105分钟",
+      "intro_raw": "2026-04-01(法国) / 2026-04-02(中国台湾) / 2026-04-03(美国) / 赞达亚 / 罗伯特·帕丁森 / 阿拉娜·哈伊姆 / 马莫多·阿西 / 海利·盖茨 / 西德妮·莱蒙 / 汉娜·格罗斯 / 安娜·巴瑞辛尼科夫 / 乔丁·库雷特 / 小迈克尔·艾勃特 / 美国 / 克里斯托弗·博格利 / 105分钟 / 爱情抓马 / 剧情 / 喜剧 / 爱情 / 克里斯托弗·博雷利 Christopher Borrelli / 英语",
+      "people": [
+        "赞达亚",
+        "罗伯特·帕丁森",
+        "阿拉娜·哈伊姆",
+        "马莫多·阿西",
+        "海利·盖茨",
+        "西德妮·莱蒙",
+        "汉娜·格罗斯",
+        "安娜·巴瑞辛尼科夫",
+        "乔丁·库雷特",
+        "小迈克尔·艾勃特",
+        "克里斯托弗·博格利",
+        "爱情抓马",
+        "克里斯托弗·博雷利 Christopher Borrelli"
+      ],
+      "cover_remote": "https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2929524191.jpg"
+    },
+    {
+      "id": "36449422",
+      "cid": "5027922077",
+      "title": "明日乐园",
+      "aka": [
+        "末日乐园",
+        "Us in Wonderland [可播放]"
+      ],
+      "url": "https://movie.douban.com/subject/36449422/",
+      "cover": "data/posters/36449422.jpg",
+      "year": "2026",
+      "mark_date": "2026-12-31",
+      "rating": 0,
+      "comment": "",
+      "countries": [
+        "中国大陆"
+      ],
+      "genres": [
+        "悬疑",
+        "奇幻"
+      ],
+      "languages": [
+        "汉语普通话"
+      ],
+      "runtime": "45分钟",
+      "intro_raw": "2026-12-24(中国大陆) / 钟楚曦 / 尹昉 / 敖子逸 / 张雅钦 / 黄晓明 / 郑云龙 / 王丹妮 / 饶嘉迪 / 王润泽 / 叶浏 / 中国大陆 / 杨宇飞 / 45分钟 / 悬疑 / 奇幻 / 胡婷 Ting Hu / 汉语普通话",
+      "people": [
+        "钟楚曦",
+        "尹昉",
+        "敖子逸",
+        "张雅钦",
+        "黄晓明",
+        "郑云龙",
+        "王丹妮",
+        "饶嘉迪",
+        "王润泽",
+        "叶浏",
+        "杨宇飞",
+        "胡婷 Ting Hu"
+      ],
+      "cover_remote": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2938529886.jpg"
+    },
+    {
+      "id": "30318116",
+      "cid": "5027904211",
+      "title": "利刃出鞘",
+      "aka": [
+        "Knives Out",
+        "致命遗产",
+        "锋回路转(台) [可播放]"
+      ],
+      "url": "https://movie.douban.com/subject/30318116/",
+      "cover": "data/posters/30318116.jpg",
+      "year": "2019",
+      "mark_date": "2026-12-31",
+      "rating": 0,
+      "comment": "",
+      "countries": [
+        "美国"
+      ],
+      "genres": [
+        "剧情",
+        "喜剧",
+        "犯罪",
+        "悬疑"
+      ],
+      "languages": [
+        "英语",
+        "西班牙语"
+      ],
+      "runtime": "130分钟",
+      "intro_raw": "2019-09-07(多伦多电影节) / 2019-11-27(美国) / 2019-11-29(中国大陆) / 丹尼尔·克雷格 / 安娜·德·阿玛斯 / 克里斯·埃文斯 / 杰米·李·柯蒂斯 / 迈克尔·珊农 / 唐·约翰逊 / 托妮·科莱特 / 勒凯斯·斯坦菲尔德 / 克里斯托弗·普卢默 / 凯瑟琳·兰福德 / 美国 / 莱恩·约翰逊 / 130分钟 / 利刃出鞘 / 剧情 / 喜剧 / 犯罪 / 悬疑 / 莱恩·约翰逊 Rian Johnson / 英语 / 西班牙语",
+      "people": [
+        "丹尼尔·克雷格",
+        "安娜·德·阿玛斯",
+        "克里斯·埃文斯",
+        "杰米·李·柯蒂斯",
+        "迈克尔·珊农",
+        "唐·约翰逊",
+        "托妮·科莱特",
+        "勒凯斯·斯坦菲尔德",
+        "克里斯托弗·普卢默",
+        "凯瑟琳·兰福德",
+        "莱恩·约翰逊",
+        "利刃出鞘",
+        "莱恩·约翰逊 Rian Johnson"
+      ],
+      "cover_remote": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2574172427.jpg"
+    },
     {
       "id": "1308609",
       "cid": "5026390417",
@@ -7970,51 +8153,6 @@
         "吕克·贝松 Luc Besson"
       ],
       "cover_remote": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2901534046.jpg"
-    },
-    {
-      "id": "1297128",
-      "cid": "4047047865",
-      "title": "人人都说我爱你",
-      "aka": [
-        "Everyone Says I Love You",
-        "大家都说我爱你",
-        "为你唱情歌 [可播放]"
-      ],
-      "url": "https://movie.douban.com/subject/1297128/",
-      "cover": "data/posters/1297128.jpg",
-      "year": "1996",
-      "mark_date": "2024-01-05",
-      "rating": 0,
-      "comment": "",
-      "countries": [
-        "美国"
-      ],
-      "genres": [
-        "喜剧",
-        "歌舞",
-        "爱情"
-      ],
-      "languages": [
-        "英语"
-      ],
-      "runtime": "101分钟",
-      "intro_raw": "1996-09-20(塞萨洛尼基国际电影节) / 1997-01-17(美国) / 伍迪·艾伦 / 娜塔莎·雷昂 / 朱莉娅·罗伯茨 / 爱德华·诺顿 / 德鲁·巴里摩尔 / 蒂姆·罗斯 / 娜塔莉·波特曼 / 阿伦·阿尔达 / 盖比·霍夫曼 / 歌蒂·韩 / 美国 / 伍迪·艾伦 / 101分钟 / 人人都说我爱你 / 喜剧 / 歌舞 / 爱情 / 伍迪·艾伦 Woody Allen / 英语",
-      "people": [
-        "伍迪·艾伦",
-        "娜塔莎·雷昂",
-        "朱莉娅·罗伯茨",
-        "爱德华·诺顿",
-        "德鲁·巴里摩尔",
-        "蒂姆·罗斯",
-        "娜塔莉·波特曼",
-        "阿伦·阿尔达",
-        "盖比·霍夫曼",
-        "歌蒂·韩",
-        "伍迪·艾伦",
-        "人人都说我爱你",
-        "伍迪·艾伦 Woody Allen"
-      ],
-      "cover_remote": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2228938927.jpg"
     },
     {
       "id": "36092284",
